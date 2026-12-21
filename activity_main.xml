@@ -1,0 +1,50 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#F3F6F4">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="18dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="SIMASTAR TECHNOLOGIES LTD" android:textColor="#126849"
+            android:textStyle="bold" android:textSize="18sp"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="SOLAR DIAGNOSTIC" android:textColor="#12352B"
+            android:textStyle="bold" android:textSize="25sp" android:paddingBottom="4dp"/>
+        <TextView android:id="@+id/status" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="DEMO MODE — no device connected"
+            android:textColor="#A05A00" android:padding="10dp" android:background="#FFF0D9"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="CONNECT DEVICE" android:textStyle="bold" android:textSize="16sp"
+            android:textColor="#12352B" android:paddingTop="18dp"/>
+        <Spinner android:id="@+id/brandSpinner" android:layout_width="match_parent"
+            android:layout_height="48dp"/>
+        <Spinner android:id="@+id/deviceSpinner" android:layout_width="match_parent"
+            android:layout_height="48dp"/>
+        <Spinner android:id="@+id/connectionSpinner" android:layout_width="match_parent"
+            android:layout_height="48dp"/>
+        <Button android:id="@+id/connectButton" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="CHECK COMPATIBILITY / CONNECT"
+            android:backgroundTint="#126849"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="LIVE SYSTEM DASHBOARD" android:textStyle="bold" android:textSize="16sp"
+            android:textColor="#12352B" android:paddingTop="20dp" android:paddingBottom="8dp"/>
+        <GridLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:columnCount="2">
+            <TextView android:id="@+id/pvVoltage" style="@style/Metric" android:text="PV Voltage\n— V"/>
+            <TextView android:id="@+id/pvPower" style="@style/Metric" android:text="PV Power\n— W"/>
+            <TextView android:id="@+id/batteryVoltage" style="@style/Metric" android:text="Battery Voltage\n— V"/>
+            <TextView android:id="@+id/batterySoc" style="@style/Metric" android:text="Battery SOC\n— %"/>
+            <TextView android:id="@+id/loadPower" style="@style/Metric" android:text="Load Power\n— W"/>
+            <TextView android:id="@+id/outputVoltage" style="@style/Metric" android:text="AC Output\n— V"/>
+        </GridLayout>
+        <TextView android:id="@+id/diagnosis" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="DIAGNOSTIC\nConnect a supported device to view real readings."
+            android:textColor="#12352B" android:background="#FFFFFF" android:padding="14dp"
+            android:layout_marginTop="14dp"/>
+        <Button android:id="@+id/reportButton" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="CREATE DIAGNOSTIC REPORT (DEMO)"
+            android:layout_marginTop="12dp" android:backgroundTint="#12352B"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Note: readings remain blank until a compatible model protocol and communication interface are implemented and tested."
+            android:textSize="12sp" android:textColor="#555555" android:paddingTop="12dp"/>
+    </LinearLayout>
+</ScrollView>
